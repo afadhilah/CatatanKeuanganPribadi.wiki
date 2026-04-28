@@ -1,5 +1,3 @@
-# Wiki Index
-
 Daftar lengkap semua dokumentasi tersedia di Wiki.
 
 ---
