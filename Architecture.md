@@ -1,5 +1,3 @@
-# Arsitektur Aplikasi
-
 Artharum menggunakan **Clean Architecture** yang dikombinasikan dengan **MVVM (Model-View-ViewModel)** pattern.
 
 ---
