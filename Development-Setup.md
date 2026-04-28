@@ -1,6 +1,4 @@
-# Development Setup
-
-Panduan lengkap untuk setup environment development CatatanKeuanganPribadi.
+Panduan lengkap untuk setup environment development Artharum.
 
 ---
 
