@@ -1,5 +1,3 @@
-# Artharum Wiki
-
 Selamat datang di Wiki resmi **Artharum** - Aplikasi Android untuk mencatat dan mengelola keuangan pribadi.
 
 ## Tujuan Aplikasi
