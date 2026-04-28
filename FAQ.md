@@ -1,7 +1,3 @@
-# FAQ - Pertanyaan yang Sering Diajukan
-
----
-
 ## Penggunaan Aplikasi
 
 ### Q: Bagaimana cara mulai menggunakan aplikasi?
