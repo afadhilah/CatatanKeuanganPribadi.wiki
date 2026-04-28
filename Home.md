@@ -1,6 +1,6 @@
-# CatatanKeuanganPribadi Wiki
+# Artharum Wiki
 
-Selamat datang di Wiki resmi **CatatanKeuanganPribadi** - Aplikasi Android untuk mencatat dan mengelola keuangan pribadi.
+Selamat datang di Wiki resmi **Artharum** - Aplikasi Android untuk mencatat dan mengelola keuangan pribadi.
 
 ## Tujuan Aplikasi
 
