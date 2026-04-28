@@ -1,5 +1,3 @@
-# Contributing Guide
-
 Terima kasih atas minat untuk berkontribusi ke Artharum! Panduan ini akan membantu Anda.
 
 ---
