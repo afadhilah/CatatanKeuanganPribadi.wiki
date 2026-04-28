@@ -1,5 +1,3 @@
-# Instalasi & User Guide
-
 Panduan lengkap untuk install dan menggunakan Artharum.
 
 ---
