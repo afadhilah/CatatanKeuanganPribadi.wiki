@@ -1,5 +1,3 @@
-# Fitur Aplikasi
-
 Artharum dilengkapi dengan fitur-fitur lengkap untuk mengelola keuangan pribadi Anda.
 
 ---
