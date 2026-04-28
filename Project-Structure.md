@@ -1,5 +1,3 @@
-# Project Structure
-
 Penjelasan lengkap struktur folder dan file dalam project CatatanKeuanganPribadi.
 
 ---
