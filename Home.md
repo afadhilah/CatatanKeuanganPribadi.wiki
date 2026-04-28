@@ -94,6 +94,3 @@ cd CatatanKeuanganPribadi
 - Discussions: Join [GitHub Discussions](../../discussions)
 
 ---
-
-**Last Updated**: April 29, 2026  
-**Version**: 1.0.0
