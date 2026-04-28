@@ -280,10 +280,10 @@ GitHub-Actions.md
 ## Quick Links
 
 ### Official Resources
-- [**GitHub Repository**](../../)
-- [**Issues**](../../issues)
-- [**Discussions**](../../discussions)
-- [**Releases**](../../discussions)
+- [**GitHub Repository**](../)
+- [**Issues**](../issues)
+- [**Discussions**](../discussions)
+- [**Releases**](../discussions)
 
 ### External Resources
 - **Android Developer**: https://developer.android.com/
