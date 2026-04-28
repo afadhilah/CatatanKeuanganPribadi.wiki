@@ -1,6 +1,4 @@
-# GitHub Actions - CI/CD Pipeline
-
-Dokumentasi lengkap tentang GitHub Actions yang digunakan untuk build dan release aplikasi.
+Dokumentasi GitHub Actions yang digunakan untuk build dan release aplikasi.
 
 ---
 
